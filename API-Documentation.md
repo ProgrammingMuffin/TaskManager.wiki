@@ -1,6 +1,6 @@
 ### Lists subsystem
 
-#### Create a new list
+- #### Create a new list
 
 ##### POST /lists/
 
