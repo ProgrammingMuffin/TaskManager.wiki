@@ -2,7 +2,7 @@
 
 ##### POST /lists/
 
-#####_request body_
+##### _request body_
 
 ```json
 {
@@ -11,7 +11,7 @@
 }
 ```
 
-#####_response (200)_
+##### _response (200)_
 ```json
 {
 	"message": "created a list"
