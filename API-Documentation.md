@@ -19,3 +19,22 @@
 	"message": "created a list"
 }
 ```
+
+- #### Get all lists
+
+##### GET /lists/
+
+```json
+{
+  "lists": [
+    {
+      "name": "Test List",
+      "recurring_deadline": "10:00:00"
+    },
+    {
+      "name": "Test List",
+      "recurring_deadline": "10:00:00"
+    }
+  ]
+}
+```
