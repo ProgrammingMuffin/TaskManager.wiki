@@ -24,6 +24,7 @@
 
 ##### GET /lists/
 
+##### _response (200)_
 ```json
 {
   "lists": [
