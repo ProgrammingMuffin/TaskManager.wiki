@@ -1,8 +1,8 @@
-### Lists subsystem
+## Lists subsystem
 
-- #### Create a new list
+### Create a new list
 
-##### POST /lists/
+#### POST /lists/
 
 ##### _request body_
 
@@ -20,9 +20,9 @@
 }
 ```
 
-- #### Get all lists
+### Get all lists
 
-##### GET /lists/
+#### GET /lists/
 
 ##### _response (200)_
 ```json
@@ -37,5 +37,16 @@
       "recurring_deadline": "10:00:00"
     }
   ]
+}
+```
+
+### Delete a list
+
+#### DELETE /lists/{listId}
+
+##### _response (200)_
+```json
+{
+  "message": "List deleted"
 }
 ```
